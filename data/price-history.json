@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T01:10:05",
+  "generatedAt": "2026-11-29T01:10:04",
   "series": {
     "nintendo-switch-2": [
       {
@@ -4043,8 +4043,8 @@
       },
       {
         "date": "2026-11-28",
-        "price": 14999.0,
-        "store": "MercadoLibre"
+        "price": 11049.0,
+        "store": "Elektra"
       }
     ],
     "nintendo-switch-lite-yellow": [
@@ -11203,6 +11203,11 @@
         "date": "2026-11-27",
         "price": 19599.0,
         "store": "Walmart"
+      },
+      {
+        "date": "2026-11-28",
+        "price": 19599.0,
+        "store": "Walmart"
       }
     ],
     "playstation-5-slim-blanco-estandar-1tb": [
@@ -12735,6 +12740,11 @@
         "date": "2026-11-27",
         "price": 8999.0,
         "store": "Walmart"
+      },
+      {
+        "date": "2026-11-28",
+        "price": 8999.0,
+        "store": "Walmart"
       }
     ],
     "rog-xbox-ally-512gb": [
@@ -13025,6 +13035,11 @@
       },
       {
         "date": "2026-11-27",
+        "price": 11999.0,
+        "store": "Walmart"
+      },
+      {
+        "date": "2026-11-28",
         "price": 11999.0,
         "store": "Walmart"
       }
@@ -15149,8 +15164,8 @@
       },
       {
         "date": "2026-11-28",
-        "price": 9799.0,
-        "store": "Amazon"
+        "price": 9304.0,
+        "store": "MercadoLibre"
       }
     ],
     "xbox-series-s-robot-white-1tb": [
@@ -15616,8 +15631,8 @@
       },
       {
         "date": "2026-11-28",
-        "price": 14999.0,
-        "store": "Amazon"
+        "price": 13599.0,
+        "store": "Sanborns"
       }
     ],
     "xbox-series-x-blanco-1tb": [
@@ -17438,8 +17453,8 @@
       },
       {
         "date": "2026-11-28",
-        "price": 19949.0,
-        "store": "MercadoLibre"
+        "price": 16699.0,
+        "store": "Elektra"
       }
     ],
     "xbox-series-x-galaxy-black-2tb": [
@@ -19722,8 +19737,8 @@
       },
       {
         "date": "2026-11-28",
-        "price": 22310.04,
-        "store": "MercadoLibre"
+        "price": 8599.0,
+        "store": "Walmart"
       }
     ]
   }

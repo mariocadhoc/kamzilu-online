@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T01:10:05",
+  "generatedAt": "2026-11-29T01:10:04",
   "sources": {
     "history": "frontend/data/price-history.json",
     "historicalJsonl": "backend/scrapers/*/data/*-historico.jsonl"
@@ -41,10 +41,10 @@
       "yearMinPrice": 6103.0,
       "yearMinDate": "2026-09-07",
       "yearMinStore": "Amazon",
-      "yearMaxPrice": 14999.0,
-      "yearMaxDate": "2026-11-28",
-      "yearMaxStore": "MercadoLibre",
-      "yearAvgPrice": 11830.12,
+      "yearMaxPrice": 12749.0,
+      "yearMaxDate": "2026-11-02",
+      "yearMaxStore": "Elektra",
+      "yearAvgPrice": 11787.65,
       "yearMostFrequentLowestStore": "Elektra"
     },
     "nintendo-switch-lite-yellow": {
@@ -91,8 +91,8 @@
     },
     "playstation-5-pro-digital-2tb": {
       "windowDays": 365,
-      "windowStartDate": "2025-11-28",
-      "windowEndDate": "2026-11-27",
+      "windowStartDate": "2025-11-29",
+      "windowEndDate": "2026-11-28",
       "windowPointCount": 352,
       "yearMinPrice": 13924.0,
       "yearMinDate": "2026-01-28",
@@ -100,13 +100,13 @@
       "yearMaxPrice": 20690.0,
       "yearMaxDate": "2026-11-18",
       "yearMaxStore": "Soriana",
-      "yearAvgPrice": 19364.41,
+      "yearAvgPrice": 19368.96,
       "yearMostFrequentLowestStore": "Elektra"
     },
     "playstation-5-slim-blanco-estandar-1tb": {
       "windowDays": 365,
-      "windowStartDate": "2025-11-28",
-      "windowEndDate": "2026-11-27",
+      "windowStartDate": "2025-11-29",
+      "windowEndDate": "2026-11-28",
       "windowPointCount": 297,
       "yearMinPrice": 7225.0,
       "yearMinDate": "2026-03-24",
@@ -114,21 +114,21 @@
       "yearMaxPrice": 16390.0,
       "yearMaxDate": "2026-09-22",
       "yearMaxStore": "Amazon",
-      "yearAvgPrice": 10304.54,
+      "yearAvgPrice": 10307.94,
       "yearMostFrequentLowestStore": "Walmart"
     },
     "rog-xbox-ally-512gb": {
       "windowDays": 365,
-      "windowStartDate": "2025-11-28",
-      "windowEndDate": "2026-11-27",
-      "windowPointCount": 58,
+      "windowStartDate": "2025-11-29",
+      "windowEndDate": "2026-11-28",
+      "windowPointCount": 59,
       "yearMinPrice": 10999.0,
       "yearMinDate": "2026-10-02",
       "yearMinStore": "Amazon",
       "yearMaxPrice": 12499.0,
       "yearMaxDate": "2026-11-22",
       "yearMaxStore": "Coppel",
-      "yearAvgPrice": 11389.45,
+      "yearAvgPrice": 11399.78,
       "yearMostFrequentLowestStore": "Amazon"
     },
     "rog-xbox-ally-x-1tb": {
@@ -156,7 +156,7 @@
       "yearMaxPrice": 9799.0,
       "yearMaxDate": "2026-11-02",
       "yearMaxStore": "Amazon",
-      "yearAvgPrice": 7551.46,
+      "yearAvgPrice": 7550.06,
       "yearMostFrequentLowestStore": "Coppel"
     },
     "xbox-series-s-robot-white-1tb": {
@@ -167,10 +167,10 @@
       "yearMinPrice": 7999.0,
       "yearMinDate": "2026-10-23",
       "yearMinStore": "MercadoLibre",
-      "yearMaxPrice": 14999.0,
-      "yearMaxDate": "2026-11-28",
-      "yearMaxStore": "Amazon",
-      "yearAvgPrice": 11096.31,
+      "yearMaxPrice": 13599.0,
+      "yearMaxDate": "2026-11-22",
+      "yearMaxStore": "Sanborns",
+      "yearAvgPrice": 11081.25,
       "yearMostFrequentLowestStore": "MercadoLibre"
     },
     "xbox-series-x-blanco-1tb": {
@@ -181,10 +181,10 @@
       "yearMinPrice": 9882.0,
       "yearMinDate": "2026-05-11",
       "yearMinStore": "Amazon",
-      "yearMaxPrice": 19949.0,
-      "yearMaxDate": "2026-11-28",
-      "yearMaxStore": "MercadoLibre",
-      "yearAvgPrice": 13027.16,
+      "yearMaxPrice": 16999.0,
+      "yearMaxDate": "2026-10-23",
+      "yearMaxStore": "Elektra",
+      "yearAvgPrice": 13017.95,
       "yearMostFrequentLowestStore": "Amazon"
     },
     "xbox-series-x-galaxy-black-2tb": {
@@ -209,10 +209,10 @@
       "yearMinPrice": 8599.0,
       "yearMinDate": "2026-06-13",
       "yearMinStore": "Walmart",
-      "yearMaxPrice": 22310.04,
-      "yearMaxDate": "2026-11-28",
-      "yearMaxStore": "MercadoLibre",
-      "yearAvgPrice": 13135.69,
+      "yearMaxPrice": 15699.0,
+      "yearMaxDate": "2026-03-12",
+      "yearMaxStore": "Liverpool",
+      "yearAvgPrice": 13096.96,
       "yearMostFrequentLowestStore": "Amazon"
     }
   },
