@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T01:10:04",
+  "generatedAt": "2026-12-02T01:10:04",
   "series": {
     "nintendo-switch-2": [
       {
@@ -1760,7 +1760,12 @@
       {
         "date": "2026-12-01",
         "price": 10999.0,
-        "store": "MercadoLibre"
+        "store": "Amazon"
+      },
+      {
+        "date": "2026-12-02",
+        "price": 10999.0,
+        "store": "Amazon"
       }
     ],
     "nintendo-switch-2+mario-kart-bundle": [
@@ -3608,6 +3613,11 @@
         "date": "2026-12-01",
         "price": 11999.0,
         "store": "MercadoLibre"
+      },
+      {
+        "date": "2026-12-02",
+        "price": 12999.0,
+        "store": "Elektra"
       }
     ],
     "nintendo-switch-2+pokemon-legends-za-bundle": [
@@ -4088,8 +4098,13 @@
       },
       {
         "date": "2026-12-01",
-        "price": 14999.0,
-        "store": "MercadoLibre"
+        "price": 11049.0,
+        "store": "Elektra"
+      },
+      {
+        "date": "2026-12-02",
+        "price": 11049.0,
+        "store": "Elektra"
       }
     ],
     "nintendo-switch-lite-yellow": [
@@ -5886,7 +5901,12 @@
       {
         "date": "2026-12-01",
         "price": 5199.0,
-        "store": "MercadoLibre"
+        "store": "Amazon"
+      },
+      {
+        "date": "2026-12-02",
+        "price": 5199.0,
+        "store": "Amazon"
       }
     ],
     "nintendo-switch-oled-blanco": [
@@ -7729,6 +7749,11 @@
         "date": "2026-12-01",
         "price": 5249.0,
         "store": "MercadoLibre"
+      },
+      {
+        "date": "2026-12-02",
+        "price": 5798.0,
+        "store": "Amazon"
       }
     ],
     "playstation-5-digital-1tb-astrobot-gt7": [
@@ -9484,8 +9509,8 @@
       },
       {
         "date": "2026-12-01",
-        "price": 15999.0,
-        "store": "MercadoLibre"
+        "price": 12199.0,
+        "store": "Walmart"
       }
     ],
     "playstation-5-pro-digital-2tb": [
@@ -11308,6 +11333,11 @@
         "date": "2026-11-30",
         "price": 19599.0,
         "store": "Walmart"
+      },
+      {
+        "date": "2026-12-01",
+        "price": 19599.0,
+        "store": "Walmart"
       }
     ],
     "playstation-5-slim-blanco-estandar-1tb": [
@@ -12850,6 +12880,11 @@
         "date": "2026-11-29",
         "price": 8999.0,
         "store": "Walmart"
+      },
+      {
+        "date": "2026-12-01",
+        "price": 8999.0,
+        "store": "Walmart"
       }
     ],
     "rog-xbox-ally-512gb": [
@@ -13157,6 +13192,11 @@
         "date": "2026-11-30",
         "price": 11999.0,
         "store": "Walmart"
+      },
+      {
+        "date": "2026-12-01",
+        "price": 12499.0,
+        "store": "Coppel"
       }
     ],
     "rog-xbox-ally-x-1tb": [
@@ -13462,6 +13502,16 @@
       },
       {
         "date": "2026-11-30",
+        "price": 28249.0,
+        "store": "Amazon"
+      },
+      {
+        "date": "2026-12-01",
+        "price": 28249.0,
+        "store": "Amazon"
+      },
+      {
+        "date": "2026-12-02",
         "price": 28249.0,
         "store": "Amazon"
       }
@@ -15304,8 +15354,13 @@
       },
       {
         "date": "2026-12-01",
-        "price": 10399.0,
-        "store": "MercadoLibre"
+        "price": 9690.0,
+        "store": "Amazon"
+      },
+      {
+        "date": "2026-12-02",
+        "price": 9690.0,
+        "store": "Amazon"
       }
     ],
     "xbox-series-s-robot-white-1tb": [
@@ -15786,8 +15841,13 @@
       },
       {
         "date": "2026-12-01",
-        "price": 17999.0,
-        "store": "MercadoLibre"
+        "price": 13599.0,
+        "store": "Sanborns"
+      },
+      {
+        "date": "2026-12-02",
+        "price": 13599.0,
+        "store": "Sears"
       }
     ],
     "xbox-series-x-blanco-1tb": [
@@ -17623,8 +17683,13 @@
       },
       {
         "date": "2026-12-01",
-        "price": 20999.0,
-        "store": "MercadoLibre"
+        "price": 17499.0,
+        "store": "Elektra"
+      },
+      {
+        "date": "2026-12-02",
+        "price": 17499.0,
+        "store": "Elektra"
       }
     ],
     "xbox-series-x-galaxy-black-2tb": [
@@ -18090,6 +18155,11 @@
       },
       {
         "date": "2026-11-30",
+        "price": 20499.0,
+        "store": "Walmart"
+      },
+      {
+        "date": "2026-12-01",
         "price": 20499.0,
         "store": "Walmart"
       }
@@ -19932,7 +20002,7 @@
       },
       {
         "date": "2026-12-01",
-        "price": 20737.0,
+        "price": 12999.0,
         "store": "Walmart"
       }
     ]
