@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T01:10:04",
+  "generatedAt": "2026-12-09T01:10:04",
   "series": {
     "nintendo-switch-2": [
       {
@@ -1794,8 +1794,8 @@
       },
       {
         "date": "2026-12-08",
-        "price": 12341.0,
-        "store": "Amazon"
+        "price": 11699.0,
+        "store": "MercadoLibre"
       }
     ],
     "nintendo-switch-2+mario-kart-bundle": [
@@ -4193,8 +4193,8 @@
       },
       {
         "date": "2026-12-08",
-        "price": 14999.0,
-        "store": "MercadoLibre"
+        "price": 11049.0,
+        "store": "Elektra"
       }
     ],
     "nintendo-switch-lite-yellow": [
@@ -7902,8 +7902,8 @@
       },
       {
         "date": "2026-12-08",
-        "price": 6699.0,
-        "store": "Amazon"
+        "price": 5990.0,
+        "store": "Soriana"
       }
     ],
     "playstation-5-digital-1tb-astrobot-gt7": [
@@ -9694,7 +9694,7 @@
       },
       {
         "date": "2026-12-08",
-        "price": 19808.0,
+        "price": 15999.0,
         "store": "MercadoLibre"
       }
     ],
@@ -11551,6 +11551,11 @@
       },
       {
         "date": "2026-12-07",
+        "price": 20690.0,
+        "store": "Soriana"
+      },
+      {
+        "date": "2026-12-08",
         "price": 20690.0,
         "store": "Soriana"
       }
@@ -13808,6 +13813,11 @@
       {
         "date": "2026-12-06",
         "price": 28249.0,
+        "store": "Amazon"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 21943.0,
         "store": "Amazon"
       }
     ],
@@ -18073,8 +18083,8 @@
       },
       {
         "date": "2026-12-08",
-        "price": 21499.0,
-        "store": "MercadoLibre"
+        "price": 17499.0,
+        "store": "Elektra"
       }
     ],
     "xbox-series-x-galaxy-black-2tb": [
@@ -20422,7 +20432,7 @@
       },
       {
         "date": "2026-12-08",
-        "price": 22548.1,
+        "price": 14869.04,
         "store": "MercadoLibre"
       }
     ]
