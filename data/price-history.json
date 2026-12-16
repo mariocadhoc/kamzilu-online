@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:10:04",
+  "generatedAt": "2026-12-16T01:10:04",
   "series": {
     "nintendo-switch-2": [
       {
@@ -1831,6 +1831,11 @@
         "date": "2026-12-15",
         "price": 10669.0,
         "store": "Amazon"
+      },
+      {
+        "date": "2026-12-16",
+        "price": 10669.0,
+        "store": "MercadoLibre"
       }
     ],
     "nintendo-switch-2+mario-kart-bundle": [
@@ -3748,6 +3753,11 @@
         "date": "2026-12-15",
         "price": 12328.9,
         "store": "MercadoLibre"
+      },
+      {
+        "date": "2026-12-16",
+        "price": 13998.0,
+        "store": "MercadoLibre"
       }
     ],
     "nintendo-switch-2+pokemon-legends-za-bundle": [
@@ -4298,6 +4308,11 @@
       },
       {
         "date": "2026-12-15",
+        "price": 11049.0,
+        "store": "Elektra"
+      },
+      {
+        "date": "2026-12-16",
         "price": 14999.0,
         "store": "MercadoLibre"
       }
@@ -6165,6 +6180,11 @@
       },
       {
         "date": "2026-12-15",
+        "price": 5199.0,
+        "store": "MercadoLibre"
+      },
+      {
+        "date": "2026-12-16",
         "price": 5199.0,
         "store": "MercadoLibre"
       }
@@ -8077,6 +8097,11 @@
       },
       {
         "date": "2026-12-15",
+        "price": 5990.0,
+        "store": "Soriana"
+      },
+      {
+        "date": "2026-12-16",
         "price": 6739.0,
         "store": "MercadoLibre"
       }
@@ -9905,6 +9930,11 @@
       {
         "date": "2026-12-15",
         "price": 19899.0,
+        "store": "MercadoLibre"
+      },
+      {
+        "date": "2026-12-16",
+        "price": 19940.5,
         "store": "MercadoLibre"
       }
     ],
@@ -11798,6 +11828,11 @@
         "date": "2026-12-14",
         "price": 20690.0,
         "store": "Soriana"
+      },
+      {
+        "date": "2026-12-15",
+        "price": 20690.0,
+        "store": "Soriana"
       }
     ],
     "playstation-5-slim-blanco-estandar-1tb": [
@@ -13395,6 +13430,16 @@
         "date": "2026-12-13",
         "price": 16999.0,
         "store": "MercadoLibre"
+      },
+      {
+        "date": "2026-12-15",
+        "price": 16999.0,
+        "store": "MercadoLibre"
+      },
+      {
+        "date": "2026-12-16",
+        "price": 16999.0,
+        "store": "MercadoLibre"
       }
     ],
     "rog-xbox-ally-512gb": [
@@ -13772,6 +13817,11 @@
         "date": "2026-12-14",
         "price": 12499.0,
         "store": "Coppel"
+      },
+      {
+        "date": "2026-12-15",
+        "price": 12499.0,
+        "store": "Coppel"
       }
     ],
     "rog-xbox-ally-x-1tb": [
@@ -14113,6 +14163,11 @@
       {
         "date": "2026-12-08",
         "price": 21943.0,
+        "store": "Amazon"
+      },
+      {
+        "date": "2026-12-15",
+        "price": 21944.0,
         "store": "Amazon"
       }
     ],
@@ -16024,7 +16079,12 @@
       },
       {
         "date": "2026-12-15",
-        "price": 11499.0,
+        "price": 9690.0,
+        "store": "Amazon"
+      },
+      {
+        "date": "2026-12-16",
+        "price": 11999.0,
         "store": "MercadoLibre"
       }
     ],
@@ -16576,8 +16636,13 @@
       },
       {
         "date": "2026-12-15",
-        "price": 14999.0,
+        "price": 13599.0,
         "store": "Amazon"
+      },
+      {
+        "date": "2026-12-16",
+        "price": 17999.0,
+        "store": "MercadoLibre"
       }
     ],
     "xbox-series-x-blanco-1tb": [
@@ -18483,7 +18548,12 @@
       },
       {
         "date": "2026-12-15",
-        "price": 21499.0,
+        "price": 17499.0,
+        "store": "Elektra"
+      },
+      {
+        "date": "2026-12-16",
+        "price": 22999.0,
         "store": "MercadoLibre"
       }
     ],
@@ -20867,7 +20937,12 @@
       },
       {
         "date": "2026-12-15",
-        "price": 21287.45,
+        "price": 8999.0,
+        "store": "MercadoLibre"
+      },
+      {
+        "date": "2026-12-16",
+        "price": 8999.0,
         "store": "MercadoLibre"
       }
     ]
