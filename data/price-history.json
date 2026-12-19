@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:10:05",
+  "generatedAt": "2026-12-19T01:10:04",
   "series": {
     "nintendo-switch-2": [
       {
@@ -1844,8 +1844,13 @@
       },
       {
         "date": "2026-12-18",
-        "price": 10669.0,
-        "store": "Amazon"
+        "price": 10569.0,
+        "store": "MercadoLibre"
+      },
+      {
+        "date": "2026-12-19",
+        "price": 11799.0,
+        "store": "Sears"
       }
     ],
     "nintendo-switch-2+mario-kart-bundle": [
@@ -3776,8 +3781,13 @@
       },
       {
         "date": "2026-12-18",
-        "price": 13998.0,
-        "store": "MercadoLibre"
+        "price": 12999.0,
+        "store": "Elektra"
+      },
+      {
+        "date": "2026-12-19",
+        "price": 12999.0,
+        "store": "Elektra"
       }
     ],
     "nintendo-switch-2+pokemon-legends-za-bundle": [
@@ -4343,8 +4353,13 @@
       },
       {
         "date": "2026-12-18",
-        "price": 14999.0,
-        "store": "MercadoLibre"
+        "price": 11049.0,
+        "store": "Elektra"
+      },
+      {
+        "date": "2026-12-19",
+        "price": 11049.0,
+        "store": "Elektra"
       }
     ],
     "nintendo-switch-lite-yellow": [
@@ -8152,8 +8167,13 @@
       },
       {
         "date": "2026-12-18",
-        "price": 6699.0,
-        "store": "Amazon"
+        "price": 5990.0,
+        "store": "Soriana"
+      },
+      {
+        "date": "2026-12-19",
+        "price": 9129.0,
+        "store": "Sears"
       }
     ],
     "playstation-5-digital-1tb-astrobot-gt7": [
@@ -11903,6 +11923,11 @@
         "date": "2026-12-17",
         "price": 20690.0,
         "store": "Soriana"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 20690.0,
+        "store": "Soriana"
       }
     ],
     "playstation-5-slim-blanco-estandar-1tb": [
@@ -13900,6 +13925,11 @@
       },
       {
         "date": "2026-12-17",
+        "price": 12499.0,
+        "store": "Coppel"
+      },
+      {
+        "date": "2026-12-18",
         "price": 12499.0,
         "store": "Coppel"
       }
@@ -16179,7 +16209,7 @@
       },
       {
         "date": "2026-12-18",
-        "price": 11849.0,
+        "price": 9899.0,
         "store": "MercadoLibre"
       }
     ],
@@ -16746,8 +16776,8 @@
       },
       {
         "date": "2026-12-18",
-        "price": 17999.0,
-        "store": "MercadoLibre"
+        "price": 13599.0,
+        "store": "Sanborns"
       }
     ],
     "xbox-series-x-blanco-1tb": [
@@ -18668,8 +18698,13 @@
       },
       {
         "date": "2026-12-18",
-        "price": 22319.0,
-        "store": "MercadoLibre"
+        "price": 17499.0,
+        "store": "Elektra"
+      },
+      {
+        "date": "2026-12-19",
+        "price": 17499.0,
+        "store": "Elektra"
       }
     ],
     "xbox-series-x-galaxy-black-2tb": [
@@ -21062,6 +21097,11 @@
       },
       {
         "date": "2026-12-17",
+        "price": 15690.0,
+        "store": "Soriana"
+      },
+      {
+        "date": "2026-12-18",
         "price": 15690.0,
         "store": "Soriana"
       }
