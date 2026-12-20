@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T01:10:04",
+  "generatedAt": "2026-12-20T01:10:04",
   "series": {
     "nintendo-switch-2": [
       {
@@ -1849,8 +1849,13 @@
       },
       {
         "date": "2026-12-19",
-        "price": 11799.0,
-        "store": "Sears"
+        "price": 10669.0,
+        "store": "Amazon"
+      },
+      {
+        "date": "2026-12-20",
+        "price": 10669.0,
+        "store": "Amazon"
       }
     ],
     "nintendo-switch-2+mario-kart-bundle": [
@@ -3786,8 +3791,13 @@
       },
       {
         "date": "2026-12-19",
-        "price": 12999.0,
-        "store": "Elektra"
+        "price": 12378.34,
+        "store": "MercadoLibre"
+      },
+      {
+        "date": "2026-12-20",
+        "price": 12378.34,
+        "store": "MercadoLibre"
       }
     ],
     "nintendo-switch-2+pokemon-legends-za-bundle": [
@@ -4360,6 +4370,11 @@
         "date": "2026-12-19",
         "price": 11049.0,
         "store": "Elektra"
+      },
+      {
+        "date": "2026-12-20",
+        "price": 14999.0,
+        "store": "MercadoLibre"
       }
     ],
     "nintendo-switch-lite-yellow": [
@@ -6240,6 +6255,16 @@
       },
       {
         "date": "2026-12-18",
+        "price": 5199.0,
+        "store": "MercadoLibre"
+      },
+      {
+        "date": "2026-12-19",
+        "price": 5199.0,
+        "store": "MercadoLibre"
+      },
+      {
+        "date": "2026-12-20",
         "price": 5199.0,
         "store": "MercadoLibre"
       }
@@ -8172,8 +8197,13 @@
       },
       {
         "date": "2026-12-19",
-        "price": 9129.0,
-        "store": "Sears"
+        "price": 5990.0,
+        "store": "Soriana"
+      },
+      {
+        "date": "2026-12-20",
+        "price": 5990.0,
+        "store": "Soriana"
       }
     ],
     "playstation-5-digital-1tb-astrobot-gt7": [
@@ -10015,6 +10045,16 @@
       {
         "date": "2026-12-18",
         "price": 18999.0,
+        "store": "MercadoLibre"
+      },
+      {
+        "date": "2026-12-19",
+        "price": 19899.0,
+        "store": "MercadoLibre"
+      },
+      {
+        "date": "2026-12-20",
+        "price": 19899.0,
         "store": "MercadoLibre"
       }
     ],
@@ -11926,6 +11966,16 @@
       },
       {
         "date": "2026-12-18",
+        "price": 20690.0,
+        "store": "Soriana"
+      },
+      {
+        "date": "2026-12-19",
+        "price": 15999.0,
+        "store": "Coppel"
+      },
+      {
+        "date": "2026-12-20",
         "price": 20690.0,
         "store": "Soriana"
       }
@@ -13930,6 +13980,16 @@
       },
       {
         "date": "2026-12-18",
+        "price": 12499.0,
+        "store": "Coppel"
+      },
+      {
+        "date": "2026-12-19",
+        "price": 12499.0,
+        "store": "Coppel"
+      },
+      {
+        "date": "2026-12-20",
         "price": 12499.0,
         "store": "Coppel"
       }
@@ -16211,6 +16271,16 @@
         "date": "2026-12-18",
         "price": 9899.0,
         "store": "MercadoLibre"
+      },
+      {
+        "date": "2026-12-19",
+        "price": 10399.0,
+        "store": "MercadoLibre"
+      },
+      {
+        "date": "2026-12-20",
+        "price": 10799.0,
+        "store": "Coppel"
       }
     ],
     "xbox-series-s-robot-white-1tb": [
@@ -16776,6 +16846,16 @@
       },
       {
         "date": "2026-12-18",
+        "price": 13599.0,
+        "store": "Sanborns"
+      },
+      {
+        "date": "2026-12-19",
+        "price": 13599.0,
+        "store": "Amazon"
+      },
+      {
+        "date": "2026-12-20",
         "price": 13599.0,
         "store": "Sanborns"
       }
@@ -18705,6 +18785,11 @@
         "date": "2026-12-19",
         "price": 17499.0,
         "store": "Elektra"
+      },
+      {
+        "date": "2026-12-20",
+        "price": 22319.0,
+        "store": "MercadoLibre"
       }
     ],
     "xbox-series-x-galaxy-black-2tb": [
@@ -21102,6 +21187,16 @@
       },
       {
         "date": "2026-12-18",
+        "price": 15690.0,
+        "store": "Soriana"
+      },
+      {
+        "date": "2026-12-19",
+        "price": 15690.0,
+        "store": "Soriana"
+      },
+      {
+        "date": "2026-12-20",
         "price": 15690.0,
         "store": "Soriana"
       }
