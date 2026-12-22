@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T01:10:04",
+  "generatedAt": "2026-12-22T01:10:04",
   "sources": {
     "history": "frontend/data/price-history.json",
     "historicalJsonl": "backend/scrapers/*/data/*-historico.jsonl"
@@ -7,8 +7,8 @@
   "stats": {
     "nintendo-switch-2": {
       "windowDays": 365,
-      "windowStartDate": "2025-12-22",
-      "windowEndDate": "2026-12-21",
+      "windowStartDate": "2025-12-23",
+      "windowEndDate": "2026-12-22",
       "windowPointCount": 354,
       "yearMinPrice": 8499.0,
       "yearMinDate": "2026-06-23",
@@ -16,21 +16,21 @@
       "yearMaxPrice": 12341.0,
       "yearMaxDate": "2026-12-05",
       "yearMaxStore": "Amazon",
-      "yearAvgPrice": 9813.09,
+      "yearAvgPrice": 9815.26,
       "yearMostFrequentLowestStore": "Amazon"
     },
     "nintendo-switch-2+mario-kart-bundle": {
       "windowDays": 365,
-      "windowStartDate": "2025-12-22",
-      "windowEndDate": "2026-12-21",
+      "windowStartDate": "2025-12-23",
+      "windowEndDate": "2026-12-22",
       "windowPointCount": 354,
       "yearMinPrice": 9638.76,
       "yearMinDate": "2026-11-09",
       "yearMinStore": "MercadoLibre",
-      "yearMaxPrice": 12999.0,
-      "yearMaxDate": "2026-12-16",
-      "yearMaxStore": "Elektra",
-      "yearAvgPrice": 11050.72,
+      "yearMaxPrice": 14187.0,
+      "yearMaxDate": "2026-12-22",
+      "yearMaxStore": "Amazon",
+      "yearAvgPrice": 11061.98,
       "yearMostFrequentLowestStore": "Amazon"
     },
     "nintendo-switch-2+pokemon-legends-za-bundle": {
@@ -41,10 +41,10 @@
       "yearMinPrice": 6103.0,
       "yearMinDate": "2026-09-07",
       "yearMinStore": "Amazon",
-      "yearMaxPrice": 14999.0,
-      "yearMaxDate": "2026-12-21",
-      "yearMaxStore": "MercadoLibre",
-      "yearAvgPrice": 11675.24,
+      "yearMaxPrice": 12749.0,
+      "yearMaxDate": "2026-11-02",
+      "yearMaxStore": "Elektra",
+      "yearAvgPrice": 11626.53,
       "yearMostFrequentLowestStore": "Elektra"
     },
     "nintendo-switch-lite-yellow": {
@@ -63,8 +63,8 @@
     },
     "nintendo-switch-oled-blanco": {
       "windowDays": 365,
-      "windowStartDate": "2025-12-22",
-      "windowEndDate": "2026-12-21",
+      "windowStartDate": "2025-12-23",
+      "windowEndDate": "2026-12-22",
       "windowPointCount": 354,
       "yearMinPrice": 3999.0,
       "yearMinDate": "2026-10-30",
@@ -72,7 +72,7 @@
       "yearMaxPrice": 9129.0,
       "yearMaxDate": "2026-04-24",
       "yearMaxStore": "Sanborns",
-      "yearAvgPrice": 5819.51,
+      "yearAvgPrice": 5823.62,
       "yearMostFrequentLowestStore": "Amazon"
     },
     "playstation-5-digital-1tb-astrobot-gt7": {
@@ -86,7 +86,7 @@
       "yearMaxPrice": 19899.0,
       "yearMaxDate": "2026-12-15",
       "yearMaxStore": "MercadoLibre",
-      "yearAvgPrice": 11317.08,
+      "yearAvgPrice": 11311.67,
       "yearMostFrequentLowestStore": "Elektra"
     },
     "playstation-5-pro-digital-2tb": {
@@ -153,10 +153,10 @@
       "yearMinPrice": 5999.0,
       "yearMinDate": "2026-11-13",
       "yearMinStore": "Coppel",
-      "yearMaxPrice": 10799.0,
-      "yearMaxDate": "2026-12-21",
-      "yearMaxStore": "Coppel",
-      "yearAvgPrice": 7727.85,
+      "yearMaxPrice": 10399.0,
+      "yearMaxDate": "2026-12-19",
+      "yearMaxStore": "MercadoLibre",
+      "yearAvgPrice": 7724.71,
       "yearMostFrequentLowestStore": "Coppel"
     },
     "xbox-series-s-robot-white-1tb": {
@@ -167,10 +167,10 @@
       "yearMinPrice": 7999.0,
       "yearMinDate": "2026-10-23",
       "yearMinStore": "MercadoLibre",
-      "yearMaxPrice": 16689.0,
-      "yearMaxDate": "2026-12-21",
-      "yearMaxStore": "Coppel",
-      "yearAvgPrice": 11512.92,
+      "yearMaxPrice": 13599.0,
+      "yearMaxDate": "2026-11-22",
+      "yearMaxStore": "Sanborns",
+      "yearAvgPrice": 11463.87,
       "yearMostFrequentLowestStore": "Amazon"
     },
     "xbox-series-x-blanco-1tb": {
@@ -181,10 +181,10 @@
       "yearMinPrice": 9882.0,
       "yearMinDate": "2026-05-11",
       "yearMinStore": "Amazon",
-      "yearMaxPrice": 19862.21,
-      "yearMaxDate": "2026-12-21",
-      "yearMaxStore": "MercadoLibre",
-      "yearAvgPrice": 13439.76,
+      "yearMaxPrice": 17499.0,
+      "yearMaxDate": "2026-12-01",
+      "yearMaxStore": "Elektra",
+      "yearAvgPrice": 13422.02,
       "yearMostFrequentLowestStore": "Amazon"
     },
     "xbox-series-x-galaxy-black-2tb": {
@@ -209,10 +209,10 @@
       "yearMinPrice": 8599.0,
       "yearMinDate": "2026-06-13",
       "yearMinStore": "Walmart",
-      "yearMaxPrice": 23999.2,
-      "yearMaxDate": "2026-12-21",
-      "yearMaxStore": "MercadoLibre",
-      "yearAvgPrice": 13263.54,
+      "yearMaxPrice": 15699.0,
+      "yearMaxDate": "2026-03-12",
+      "yearMaxStore": "Liverpool",
+      "yearAvgPrice": 13240.07,
       "yearMostFrequentLowestStore": "Amazon"
     }
   },
