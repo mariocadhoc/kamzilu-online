@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:10:04",
+  "generatedAt": "2026-12-26T01:10:04",
   "series": {
     "nintendo-switch-2": [
       {
@@ -1881,6 +1881,11 @@
         "date": "2026-12-25",
         "price": 10669.0,
         "store": "Amazon"
+      },
+      {
+        "date": "2026-12-26",
+        "price": 10669.0,
+        "store": "MercadoLibre"
       }
     ],
     "nintendo-switch-2+mario-kart-bundle": [
@@ -3848,6 +3853,11 @@
         "date": "2026-12-25",
         "price": 12359.8,
         "store": "MercadoLibre"
+      },
+      {
+        "date": "2026-12-26",
+        "price": 12359.8,
+        "store": "MercadoLibre"
       }
     ],
     "nintendo-switch-2+pokemon-legends-za-bundle": [
@@ -4448,6 +4458,11 @@
       },
       {
         "date": "2026-12-25",
+        "price": 9349.0,
+        "store": "Elektra"
+      },
+      {
+        "date": "2026-12-26",
         "price": 14999.0,
         "store": "MercadoLibre"
       }
@@ -6365,6 +6380,11 @@
       },
       {
         "date": "2026-12-25",
+        "price": 5199.0,
+        "store": "MercadoLibre"
+      },
+      {
+        "date": "2026-12-26",
         "price": 5199.0,
         "store": "MercadoLibre"
       }
@@ -8327,8 +8347,13 @@
       },
       {
         "date": "2026-12-25",
-        "price": 6575.0,
-        "store": "MercadoLibre"
+        "price": 5990.0,
+        "store": "Soriana"
+      },
+      {
+        "date": "2026-12-26",
+        "price": 5990.0,
+        "store": "Soriana"
       }
     ],
     "playstation-5-digital-1tb-astrobot-gt7": [
@@ -10204,6 +10229,11 @@
       },
       {
         "date": "2026-12-25",
+        "price": 19940.5,
+        "store": "MercadoLibre"
+      },
+      {
+        "date": "2026-12-26",
         "price": 19940.5,
         "store": "MercadoLibre"
       }
@@ -12146,6 +12176,16 @@
       },
       {
         "date": "2026-12-24",
+        "price": 20690.0,
+        "store": "Soriana"
+      },
+      {
+        "date": "2026-12-25",
+        "price": 20690.0,
+        "store": "Soriana"
+      },
+      {
+        "date": "2026-12-26",
         "price": 20690.0,
         "store": "Soriana"
       }
@@ -14180,6 +14220,11 @@
       },
       {
         "date": "2026-12-24",
+        "price": 12499.0,
+        "store": "Coppel"
+      },
+      {
+        "date": "2026-12-25",
         "price": 12499.0,
         "store": "Coppel"
       }
@@ -16494,7 +16539,12 @@
       },
       {
         "date": "2026-12-25",
-        "price": 11499.0,
+        "price": 10799.0,
+        "store": "Coppel"
+      },
+      {
+        "date": "2026-12-26",
+        "price": 11899.0,
         "store": "MercadoLibre"
       }
     ],
@@ -17096,6 +17146,11 @@
       },
       {
         "date": "2026-12-25",
+        "price": 13599.0,
+        "store": "Amazon"
+      },
+      {
+        "date": "2026-12-26",
         "price": 15799.0,
         "store": "MercadoLibre"
       }
@@ -19053,7 +19108,12 @@
       },
       {
         "date": "2026-12-25",
-        "price": 19694.8,
+        "price": 17499.0,
+        "store": "Elektra"
+      },
+      {
+        "date": "2026-12-26",
+        "price": 22499.0,
         "store": "MercadoLibre"
       }
     ],
@@ -21487,8 +21547,13 @@
       },
       {
         "date": "2026-12-25",
-        "price": 22799.24,
-        "store": "MercadoLibre"
+        "price": 15690.0,
+        "store": "Soriana"
+      },
+      {
+        "date": "2026-12-26",
+        "price": 15690.0,
+        "store": "Soriana"
       }
     ]
   }
